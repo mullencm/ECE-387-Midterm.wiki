@@ -2,10 +2,16 @@
 
 **Materials:** 
 
-*Arduino Uno and correspondent Software
-*Breadboard
-*Three 1000 Ohm Resistors
-*Cup of water
-*Funduino Water Sensor
-*Three LEDs
-*Three male to female wires
+•Arduino Uno and correspondent Software
+
+•Breadboard
+
+•Three 1000 Ohm Resistors
+
+•Cup of water
+
+•Funduino Water Sensor
+
+•Three LEDs
+
+•Three male to female wires
