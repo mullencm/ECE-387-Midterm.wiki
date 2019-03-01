@@ -40,3 +40,9 @@ The red LED is lit once the program begins, as the sensor is not yet submerged. 
 
 **Discussions:**
 
+Depth can be successfully measured and recorded by the sensor, and the lights are successful in altering based on how much of the sensor is submerged. However, the sensor does not give precise measurements, or units to the measurements. The sensor outputs a pin value, a voltage value, and not in direct units. While I attempted to stick the sensor into the water and measure physical depth to relate to the pin values, this could be inaccurate and disproven by dropping a single drop of water on the sensor towards the top and "cheating" a larger depth. So it was very difficult to measure an accurate reading considering the sensor does not measure the distance from its top to its bottom. 
+
+For a simple system that does not need an extremely precise depth reading or a large depth measurement as the sensor can only record 42.3mm deep (approximately 1.65 inches) this specific Funduino Water Level Sensor would do a good job. 
+
+356 corresponded to 2.92 mm
+380 corresponded to 3.8 mm
