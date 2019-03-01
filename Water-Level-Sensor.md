@@ -30,3 +30,13 @@
 
 5) Verify and upload code to the Arduino board. Once this is done, slowly dip the sensor into a cup of water, using caution, and observing both the Arduino serial monitor and the changing of the LEDs.
 
+![](IMG_5527.JPG)
+
+The final product should look exactly like this one.
+
+**Results:**
+
+The red LED is lit once the program begins, as the sensor is not yet submerged. After a small amount of the sensor is dipped into the water, the red LED turns off and the yellow LED turns on. Once most of the sensor is submerged, the yellow LED turns off and the green LED turns on.
+
+**Discussions:**
+
