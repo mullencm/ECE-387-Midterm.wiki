@@ -7,9 +7,13 @@ A water flow sensor consists of three parts. These parts being a plastic body, a
 
 ![](https://i.stack.imgur.com/ymuSe.png)
 
-Working Flow Sensor is shown here. 
+**Working Flow Sensor is shown here:**
 
 [https://youtu.be/OunP_IeEU54](https://www.youtube.com/watch?v=OunP_IeEU54)
 
 **Water Level Sensor:**
 The water level sensor operates with the metal strips attached to it. These exposed traces are connected to a ground plane and next to them are additional traces containing an extremely small resistance. Once the water comes into contact with the exposed trace, it will then short the additional traces with the small resistivity to the grounded traces. Until this, the additional traces measure "high" until triggered by the water. Within Arduino, the measured "high" outputs a pin value of 0. The sensor was also bought from OddWires.com for 99¢ which was about the average price for a single purchased sensor.
+
+**Working Flow Sensor is shown here:**
+
+[https://youtu.be/JhlSHeyj0zc](https://www.youtube.com/watch?v=JhlSHeyj0zc)
