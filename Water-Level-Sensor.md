@@ -1,4 +1,4 @@
-**Description:** This experiment showcases the functionality of the water level sensor. The water level sensor is hooked up to the Arduino UNO board's Analog port in order to read data coming from it. The water sensor was at first dipped into water to test how it differentiates how far it is submerged. 
+**Description:** This experiment showcases the functionality of the water level sensor. The water level sensor is hooked up to the Arduino UNO board's Analog port in order to read data coming from it. The water sensor was at first dipped into water to test how it differentiates how far it is submerged. Colored LEDs will light up according to how far the sensor is submerged. As an addition to this experiment, the pin values of other fluids were monitored.
 
 **Materials:** 
 
