@@ -38,6 +38,8 @@ The final product should look exactly like this one.
 
 The red LED is lit once the program begins, as the sensor is not yet submerged. After a small amount of the sensor is dipped into the water, the red LED turns off and the yellow LED turns on. Once most of the sensor is submerged, the yellow LED turns off and the green LED turns on.
 
+![](https://i.imgur.com/l9wrHCg.png)
+
 **Discussions:**
 
 Depth can be successfully measured and recorded by the sensor, and the lights are successful in altering based on how much of the sensor is submerged. However, the sensor does not give precise measurements, or units to the measurements. The sensor outputs a pin value, a voltage value, and not in direct units. While I attempted to stick the sensor into the water and measure physical depth to relate to the pin values, this could be inaccurate and disproven by dropping a single drop of water on the sensor towards the top and "cheating" a larger depth. So it was very difficult to measure an accurate reading considering the sensor does not measure the distance from its top to its bottom. 
