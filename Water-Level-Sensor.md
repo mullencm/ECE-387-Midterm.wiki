@@ -30,7 +30,7 @@
 
 5) Verify and upload code to the Arduino board. Once this is done, slowly dip the sensor into a cup of water, using caution, and observing both the Arduino serial monitor and the changing of the LEDs.
 
-![](https://imgur.com/a/LkPZaxf)
+![https://imgur.com/yuYeUFR](https://imgur.com/a/LkPZaxf)
 
 The final product should look exactly like this one.
 
